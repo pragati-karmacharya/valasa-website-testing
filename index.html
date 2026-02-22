@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Business Assistant | Valasa Traders</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Valasa Traders</h2>
+                <p>Internal Operations</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-view="dashboard">
+                    <span class="material-icons">dashboard</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item" data-view="data">
+                    <span class="material-icons">add_box</span>
+                    Data Management
+                </a>
+                <a href="#" class="nav-item" data-view="directories">
+                    <span class="material-icons">contact_page</span>
+                    Directories
+                </a>
+                <a href="#" class="nav-item" data-view="inventory">
+                    <span class="material-icons">inventory_2</span>
+                    Inventory
+                </a>
+                <a href="#" class="nav-item" data-view="sales">
+                    <span class="material-icons">receipt_long</span>
+                    Sales & Orders
+                </a>
+                <a href="#" class="nav-item" data-view="payments">
+                    <span class="material-icons">payments</span>
+                    Payments
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-actions">
+                    <div class="alert-icon" id="theme-toggle" title="Toggle Light/Dark Theme">
+                        <span class="material-icons">light_mode</span>
+                    </div>
+                    <div class="alert-icon" id="header-alerts">
+                        <span class="material-icons">notifications</span>
+                        <span class="badge" id="notification-count">0</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="view-container" id="view-dashboard">
+                <!-- Dashboard content will be injected here -->
+            </div>
+            <div class="view-container hidden" id="view-data">
+                <!-- Data Management Form Content -->
+            </div>
+            <div class="view-container hidden" id="view-directories">
+                <!-- Directories Content -->
+            </div>
+            <div class="view-container hidden" id="view-inventory">
+                <!-- Inventory content -->
+            </div>
+            <div class="view-container hidden" id="view-sales">
+                <!-- Sales content -->
+            </div>
+            <div class="view-container hidden" id="view-payments">
+                <!-- Payments content -->
+            </div>
+        </main>
+
+        <!-- AI Assistant Sidebar -->
+        <aside class="ai-assistant collapsed" id="ai-assistant">
+            <div class="ai-header" id="ai-toggle">
+                <span class="material-icons">auto_awesome</span>
+                <h3>AI Assistant</h3>
+                <span class="material-icons expand-icon">expand_less</span>
+            </div>
+            <div class="ai-body">
+                <div class="chat-container" id="chat-messages">
+                    <div class="chat-message bot">
+                        Hello! I can help you find products about to expire, low in stock, or clients with due payments.
+                        Ask me anything!
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="ai-input" placeholder="Ask a question..." autocomplete="off">
+                    <button id="ai-send"><span class="material-icons">send</span></button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Modals & Overlays -->
+    <div class="notification-panel hidden" id="notification-panel">
+        <div class="notification-header">
+            <h3>Alerts & Reminders</h3>
+        </div>
+        <div class="notification-list" id="notification-list">
+            <!-- Notifications will be injected here -->
+        </div>
+    </div>
+
+    <!-- Order Details Modal -->
+    <div class="modal-overlay hidden" id="modal-order">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-order-title">Order Details</h3>
+                <span class="material-icons close-modal" id="close-modal-order">close</span>
+            </div>
+            <div class="modal-body" id="modal-order-body">
+                <!-- Order items will go here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
